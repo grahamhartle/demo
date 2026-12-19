@@ -6,7 +6,7 @@ A minimal Python workspace: `hello.py` is the only source file. No manifest, dep
 
 ## Known state
 
-- Git repo initialized on branch `main`, with no commits yet.
+- Git repo on branch `main`; history starts at `first commit` (193820b).
 - `hello.py` is a standalone script; run it with `python3 hello.py` (verified on Python 3.15).
 - `.opencode/memory/` holds only an empty memory block; its `.gitignore` is `*`, so the directory is intentionally untracked.
 - No `package.json`, `pyproject.toml`, test runner, or linter exists. Any such command would fail.
